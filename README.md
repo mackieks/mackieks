@@ -1,5 +1,6 @@
 **recently completed projects**
 
+🍁 **maplepad 2.0** - [link](https://github.com/mackieks/MaplePad) <br>
 💎 **diamond** - [link](https://github.com/mackieks/diamond) <br>
 🟦 **kawaii** - [link](https://github.com/mackieks/Kawaii), [news](https://news.google.com/search?q=kawaii%20wii)<br>
 🍈 **melonHD** - [link](https://github.com/mackieks/melonHD/) <br>
